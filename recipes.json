@@ -1,0 +1,2466 @@
+[
+  {
+    "id": 1,
+    "name": "Nigerian Jollof Rice",
+    "category": "Rice Dishes",
+    "description": "Nigerian Jollof Rice, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://beyondtastee.co.uk/cdn/shop/files/Beeyondd00245_1.jpg?v=1728337700",
+    "ingredients": [
+      "3 cups long-grain parboiled rice",
+      "4 tomatoes",
+      "2 red bell peppers",
+      "2 scotch bonnet peppers",
+      "1 onion",
+      "2 tablespoons tomato paste",
+      "Vegetable oil",
+      "2 cups chicken stock",
+      "Salt",
+      "Curry powder",
+      "Thyme"
+    ],
+    "instructions": [
+      "Wash the rice and set aside.",
+      "Blend the tomatoes, red bell peppers, scotch bonnet peppers and onion.",
+      "Heat vegetable oil in a pot and fry the tomato paste briefly.",
+      "Add the blended pepper mixture and cook until reduced and thickened.",
+      "Add chicken stock, curry powder, thyme and salt. Bring to a simmer.",
+      "Add the rice and stir so it is coated in the sauce.",
+      "Cover and cook on low heat until the rice is tender, adding a little stock or water if needed.",
+      "Fluff gently and serve your Nigerian Jollof Rice."
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Nigerian Fried Rice",
+    "category": "Rice Dishes",
+    "description": "Nigerian Fried Rice, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://tkpe6wrwxmgsladx.public.blob.vercel-storage.com/recipes/nigerian-fried-rice.jpg",
+    "ingredients": [
+      "2 cups rice",
+      "Tomatoes or tomato paste",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil",
+      "Stock or water",
+      "Salt and seasoning",
+      "Curry powder and thyme"
+    ],
+    "instructions": [
+      "Rinse the rice and set it aside.",
+      "Prepare and blend the peppers and tomatoes where needed.",
+      "Heat oil in a pot and cook the pepper mixture until its raw taste reduces.",
+      "Add stock, salt and seasonings, then bring to a gentle boil.",
+      "Add the rice, stir, cover and cook until tender, adding a little water if needed.",
+      "Taste, adjust seasoning and serve."
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Ofada Rice and Ayamase",
+    "category": "Rice Dishes",
+    "description": "Ofada Rice and Ayamase, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://image.api.sportal365.com/process/smp-images-production/pulse.ng/26072024/7b67abe1-03dd-49c2-b9ec-cbc23a7e930a?operations=autocrop%28700%3A467%29",
+    "ingredients": [
+      "2 cups rice",
+      "Tomatoes or tomato paste",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil",
+      "Stock or water",
+      "Salt and seasoning",
+      "Curry powder and thyme"
+    ],
+    "instructions": [
+      "Rinse the rice and set it aside.",
+      "Prepare and blend the peppers and tomatoes where needed.",
+      "Heat oil in a pot and cook the pepper mixture until its raw taste reduces.",
+      "Add stock, salt and seasonings, then bring to a gentle boil.",
+      "Add the rice, stir, cover and cook until tender, adding a little water if needed.",
+      "Taste, adjust seasoning and serve."
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Coconut Rice",
+    "category": "Rice Dishes",
+    "description": "Coconut Rice, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://eatwellabi.com/wp-content/uploads/2022/01/Coconut-rice-9.jpg",
+    "ingredients": [
+      "2 cups rice",
+      "Tomatoes or tomato paste",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil",
+      "Stock or water",
+      "Salt and seasoning",
+      "Curry powder and thyme"
+    ],
+    "instructions": [
+      "Rinse the rice and set it aside.",
+      "Prepare and blend the peppers and tomatoes where needed.",
+      "Heat oil in a pot and cook the pepper mixture until its raw taste reduces.",
+      "Add stock, salt and seasonings, then bring to a gentle boil.",
+      "Add the rice, stir, cover and cook until tender, adding a little water if needed.",
+      "Taste, adjust seasoning and serve."
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Native Rice",
+    "category": "Rice Dishes",
+    "description": "Native Rice, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://static.wixstatic.com/media/2e0d98_ba4e205f0ded47bcbeb46256fb90b9c3~mv2.jpg/v1/fill/w_918%2Ch_679%2Cq_90%2Cenc_avif%2Cquality_auto/2e0d98_ba4e205f0ded47bcbeb46256fb90b9c3~mv2.jpg",
+    "ingredients": [
+      "2 cups rice",
+      "Tomatoes or tomato paste",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil",
+      "Stock or water",
+      "Salt and seasoning",
+      "Curry powder and thyme"
+    ],
+    "instructions": [
+      "Rinse the rice and set it aside.",
+      "Prepare and blend the peppers and tomatoes where needed.",
+      "Heat oil in a pot and cook the pepper mixture until its raw taste reduces.",
+      "Add stock, salt and seasonings, then bring to a gentle boil.",
+      "Add the rice, stir, cover and cook until tender, adding a little water if needed.",
+      "Taste, adjust seasoning and serve."
+    ]
+  },
+  {
+    "id": 6,
+    "name": "White Rice and Stew",
+    "category": "Rice Dishes",
+    "description": "White Rice and Stew, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://tawonafoods.com.ng/product-images/-653652716224704772.jpg",
+    "ingredients": [
+      "2 cups rice",
+      "Tomatoes or tomato paste",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil",
+      "Stock or water",
+      "Salt and seasoning",
+      "Curry powder and thyme"
+    ],
+    "instructions": [
+      "Rinse the rice and set it aside.",
+      "Prepare and blend the peppers and tomatoes where needed.",
+      "Heat oil in a pot and cook the pepper mixture until its raw taste reduces.",
+      "Add stock, salt and seasonings, then bring to a gentle boil.",
+      "Add the rice, stir, cover and cook until tender, adding a little water if needed.",
+      "Taste, adjust seasoning and serve."
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Banga Rice",
+    "category": "Rice Dishes",
+    "description": "Banga Rice, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://www.nairaland.com/attachments/8090341_bangariceurhobo_jpeg36dd27c243e7135d604893c955315f94",
+    "ingredients": [
+      "2 cups rice",
+      "Tomatoes or tomato paste",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil",
+      "Stock or water",
+      "Salt and seasoning",
+      "Curry powder and thyme"
+    ],
+    "instructions": [
+      "Rinse the rice and set it aside.",
+      "Prepare and blend the peppers and tomatoes where needed.",
+      "Heat oil in a pot and cook the pepper mixture until its raw taste reduces.",
+      "Add stock, salt and seasonings, then bring to a gentle boil.",
+      "Add the rice, stir, cover and cook until tender, adding a little water if needed.",
+      "Taste, adjust seasoning and serve."
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Palm Oil Rice",
+    "category": "Rice Dishes",
+    "description": "Palm Oil Rice, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://www.myactivekitchen.com/wp-content/uploads/2015/07/palm-oil-rice-3-500x500.jpg",
+    "ingredients": [
+      "2 cups rice",
+      "Tomatoes or tomato paste",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil",
+      "Stock or water",
+      "Salt and seasoning",
+      "Curry powder and thyme"
+    ],
+    "instructions": [
+      "Rinse the rice and set it aside.",
+      "Prepare and blend the peppers and tomatoes where needed.",
+      "Heat oil in a pot and cook the pepper mixture until its raw taste reduces.",
+      "Add stock, salt and seasonings, then bring to a gentle boil.",
+      "Add the rice, stir, cover and cook until tender, adding a little water if needed.",
+      "Taste, adjust seasoning and serve."
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Rice and Beans",
+    "category": "Rice Dishes",
+    "description": "Rice and Beans, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://chowdeck.com/store/_next/image?q=75&url=https%3A%2F%2Ffiles.chowdeck.com%2Ffit-in%2F1200x675%2Fimages%2F2026%2F2026-03-29%2FNHBpdRx8R8ZnBIkX02oXj.png&w=3840",
+    "ingredients": [
+      "2 cups rice",
+      "Tomatoes or tomato paste",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil",
+      "Stock or water",
+      "Salt and seasoning",
+      "Curry powder and thyme"
+    ],
+    "instructions": [
+      "Rinse the rice and set it aside.",
+      "Prepare and blend the peppers and tomatoes where needed.",
+      "Heat oil in a pot and cook the pepper mixture until its raw taste reduces.",
+      "Add stock, salt and seasonings, then bring to a gentle boil.",
+      "Add the rice, stir, cover and cook until tender, adding a little water if needed.",
+      "Taste, adjust seasoning and serve."
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Concoction Rice",
+    "category": "Rice Dishes",
+    "description": "Concoction Rice, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://i0.wp.com/1qfoodplatter.com/wp-content/uploads/2015/11/nigerian-concoction-rice-with-mackerel-fish.jpg?ssl=1",
+    "ingredients": [
+      "2 cups rice",
+      "Tomatoes or tomato paste",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil",
+      "Stock or water",
+      "Salt and seasoning",
+      "Curry powder and thyme"
+    ],
+    "instructions": [
+      "Rinse the rice and set it aside.",
+      "Prepare and blend the peppers and tomatoes where needed.",
+      "Heat oil in a pot and cook the pepper mixture until its raw taste reduces.",
+      "Add stock, salt and seasonings, then bring to a gentle boil.",
+      "Add the rice, stir, cover and cook until tender, adding a little water if needed.",
+      "Taste, adjust seasoning and serve."
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Egusi Soup",
+    "category": "Nigerian Soups",
+    "description": "Egusi Soup, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZl34mBgOmGchEMgRf_l7e6mVaZxKhbKcixX3pgXHSzw&s=10",
+    "ingredients": [
+      "Assorted meat or fish",
+      "Ground egusi, ogbono or other soup base as appropriate",
+      "Palm oil",
+      "Onion",
+      "Pepper",
+      "Stock or water",
+      "Leafy vegetables or other soup vegetables",
+      "Crayfish",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Wash and season the meat or fish, then cook until tender; reserve the stock.",
+      "Prepare the soup base and vegetables. Wash and slice the leaves if using.",
+      "Heat palm oil in a pot and add the pepper and other base ingredients as appropriate.",
+      "Add the cooked meat or fish, stock, crayfish and seasoning.",
+      "Add vegetables at the appropriate stage and simmer until cooked.",
+      "Taste and adjust seasoning. Serve hot with a Nigerian swallow."
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Efo Riro",
+    "category": "Nigerian Soups",
+    "description": "Efo Riro, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT978_6PUQOPm4uIoeRL_BIpDjiL1pNWtVRLFg3UrdYSQ&s=10",
+    "ingredients": [
+      "Assorted meat or fish",
+      "Ground egusi, ogbono or other soup base as appropriate",
+      "Palm oil",
+      "Onion",
+      "Pepper",
+      "Stock or water",
+      "Leafy vegetables or other soup vegetables",
+      "Crayfish",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Wash and season the meat or fish, then cook until tender; reserve the stock.",
+      "Prepare the soup base and vegetables. Wash and slice the leaves if using.",
+      "Heat palm oil in a pot and add the pepper and other base ingredients as appropriate.",
+      "Add the cooked meat or fish, stock, crayfish and seasoning.",
+      "Add vegetables at the appropriate stage and simmer until cooked.",
+      "Taste and adjust seasoning. Serve hot with a Nigerian swallow."
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Ogbono Soup",
+    "category": "Nigerian Soups",
+    "description": "Ogbono Soup, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtdRDboEIN6qJJAARX6NLIECg-hFAktk-qufKeNpTKUQ&s=10",
+    "ingredients": [
+      "Assorted meat or fish",
+      "Ground egusi, ogbono or other soup base as appropriate",
+      "Palm oil",
+      "Onion",
+      "Pepper",
+      "Stock or water",
+      "Leafy vegetables or other soup vegetables",
+      "Crayfish",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Wash and season the meat or fish, then cook until tender; reserve the stock.",
+      "Prepare the soup base and vegetables. Wash and slice the leaves if using.",
+      "Heat palm oil in a pot and add the pepper and other base ingredients as appropriate.",
+      "Add the cooked meat or fish, stock, crayfish and seasoning.",
+      "Add vegetables at the appropriate stage and simmer until cooked.",
+      "Taste and adjust seasoning. Serve hot with a Nigerian swallow."
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Okra Soup",
+    "category": "Nigerian Soups",
+    "description": "Okra Soup, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTCj4hllDtbZijspgEVRmcs1ru73YfZY6cAwjcXpGgZQ&s=10",
+    "ingredients": [
+      "Assorted meat or fish",
+      "Ground egusi, ogbono or other soup base as appropriate",
+      "Palm oil",
+      "Onion",
+      "Pepper",
+      "Stock or water",
+      "Leafy vegetables or other soup vegetables",
+      "Crayfish",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Wash and season the meat or fish, then cook until tender; reserve the stock.",
+      "Prepare the soup base and vegetables. Wash and slice the leaves if using.",
+      "Heat palm oil in a pot and add the pepper and other base ingredients as appropriate.",
+      "Add the cooked meat or fish, stock, crayfish and seasoning.",
+      "Add vegetables at the appropriate stage and simmer until cooked.",
+      "Taste and adjust seasoning. Serve hot with a Nigerian swallow."
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Bitterleaf Soup",
+    "category": "Nigerian Soups",
+    "description": "Bitterleaf Soup, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUB9lAooQJss7qOMmPMvAKzkMqomLJJ48lH_iz7bIaFg&s=10",
+    "ingredients": [
+      "Assorted meat or fish",
+      "Ground egusi, ogbono or other soup base as appropriate",
+      "Palm oil",
+      "Onion",
+      "Pepper",
+      "Stock or water",
+      "Leafy vegetables or other soup vegetables",
+      "Crayfish",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Wash and season the meat or fish, then cook until tender; reserve the stock.",
+      "Prepare the soup base and vegetables. Wash and slice the leaves if using.",
+      "Heat palm oil in a pot and add the pepper and other base ingredients as appropriate.",
+      "Add the cooked meat or fish, stock, crayfish and seasoning.",
+      "Add vegetables at the appropriate stage and simmer until cooked.",
+      "Taste and adjust seasoning. Serve hot with a Nigerian swallow."
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Oha Soup",
+    "category": "Nigerian Soups",
+    "description": "Oha Soup, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxGgEa6LGBQV6SpIWClPABSfqkvQ72tACzE7eSIAiJwQ&s=10",
+    "ingredients": [
+      "Assorted meat or fish",
+      "Ground egusi, ogbono or other soup base as appropriate",
+      "Palm oil",
+      "Onion",
+      "Pepper",
+      "Stock or water",
+      "Leafy vegetables or other soup vegetables",
+      "Crayfish",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Wash and season the meat or fish, then cook until tender; reserve the stock.",
+      "Prepare the soup base and vegetables. Wash and slice the leaves if using.",
+      "Heat palm oil in a pot and add the pepper and other base ingredients as appropriate.",
+      "Add the cooked meat or fish, stock, crayfish and seasoning.",
+      "Add vegetables at the appropriate stage and simmer until cooked.",
+      "Taste and adjust seasoning. Serve hot with a Nigerian swallow."
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Afang Soup",
+    "category": "Nigerian Soups",
+    "description": "Afang Soup, a Nigerian favourite prepared with familiar local ingredients.",
+    "image":"data:image/jpeg;base64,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",
+    "ingredients": [
+      "Assorted meat or fish",
+      "Ground egusi, ogbono or other soup base as appropriate",
+      "Palm oil",
+      "Onion",
+      "Pepper",
+      "Stock or water",
+      "Leafy vegetables or other soup vegetables",
+      "Crayfish",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Wash and season the meat or fish, then cook until tender; reserve the stock.",
+      "Prepare the soup base and vegetables. Wash and slice the leaves if using.",
+      "Heat palm oil in a pot and add the pepper and other base ingredients as appropriate.",
+      "Add the cooked meat or fish, stock, crayfish and seasoning.",
+      "Add vegetables at the appropriate stage and simmer until cooked.",
+      "Taste and adjust seasoning. Serve hot with a Nigerian swallow."
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Edikang Ikong",
+    "category": "Nigerian Soups",
+    "description": "Edikang Ikong, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNJhm-gYyImun5wtExBC-aTMmx9ylP3Od71pFCTIzf3A&s=10",
+    "ingredients": [
+      "Assorted meat or fish",
+      "Ground egusi, ogbono or other soup base as appropriate",
+      "Palm oil",
+      "Onion",
+      "Pepper",
+      "Stock or water",
+      "Leafy vegetables or other soup vegetables",
+      "Crayfish",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Wash and season the meat or fish, then cook until tender; reserve the stock.",
+      "Prepare the soup base and vegetables. Wash and slice the leaves if using.",
+      "Heat palm oil in a pot and add the pepper and other base ingredients as appropriate.",
+      "Add the cooked meat or fish, stock, crayfish and seasoning.",
+      "Add vegetables at the appropriate stage and simmer until cooked.",
+      "Taste and adjust seasoning. Serve hot with a Nigerian swallow."
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Banga Soup",
+    "category": "Nigerian Soups",
+    "description": "Banga Soup, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3pw0yxJ_fmegojI6PGiKHlQHIm20p3J9Qnj2Q6MOR5Q&s=10",
+    "ingredients": [
+      "Assorted meat or fish",
+      "Ground egusi, ogbono or other soup base as appropriate",
+      "Palm oil",
+      "Onion",
+      "Pepper",
+      "Stock or water",
+      "Leafy vegetables or other soup vegetables",
+      "Crayfish",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Wash and season the meat or fish, then cook until tender; reserve the stock.",
+      "Prepare the soup base and vegetables. Wash and slice the leaves if using.",
+      "Heat palm oil in a pot and add the pepper and other base ingredients as appropriate.",
+      "Add the cooked meat or fish, stock, crayfish and seasoning.",
+      "Add vegetables at the appropriate stage and simmer until cooked.",
+      "Taste and adjust seasoning. Serve hot with a Nigerian swallow."
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Nsala Soup",
+    "category": "Nigerian Soups",
+    "description": "Nsala Soup, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmVk3OJOXKyBT1Z3gLxJ8bG5ng2Uv6xDG_5ImzTBtTPA&s=10",
+    "ingredients": [
+      "Assorted meat or fish",
+      "Ground egusi, ogbono or other soup base as appropriate",
+      "Palm oil",
+      "Onion",
+      "Pepper",
+      "Stock or water",
+      "Leafy vegetables or other soup vegetables",
+      "Crayfish",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Wash and season the meat or fish, then cook until tender; reserve the stock.",
+      "Prepare the soup base and vegetables. Wash and slice the leaves if using.",
+      "Heat palm oil in a pot and add the pepper and other base ingredients as appropriate.",
+      "Add the cooked meat or fish, stock, crayfish and seasoning.",
+      "Add vegetables at the appropriate stage and simmer until cooked.",
+      "Taste and adjust seasoning. Serve hot with a Nigerian swallow."
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Pounded Yam",
+    "category": "Swallows",
+    "description": "Pounded Yam, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIG81DNm7LriJUDFio6OtbnuoCeu3kOISGB0CqCtXsrA&s=10",
+    "ingredients": [
+      "Cassava, yam, wheat, maize or rice flour/staple (depending on the swallow)",
+      "Water"
+    ],
+    "instructions": [
+      "Bring water to a boil in a sturdy pot.",
+      "Prepare the flour or cooked staple according to the type of swallow.",
+      "Add it gradually while stirring firmly to prevent lumps.",
+      "Continue stirring until smooth, stretchy or firm as appropriate.",
+      "Add a little hot water if needed, cover briefly and steam until fully cooked.",
+      "Serve warm with a Nigerian soup."
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Amala",
+    "category": "Swallows",
+    "description": "Amala, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSm-Wc3bqdpAZG72Q2gfGkj6_lEEj8I4i1tId_Q_G_EQA&s=10",
+    "ingredients": [
+      "Cassava, yam, wheat, maize or rice flour/staple (depending on the swallow)",
+      "Water"
+    ],
+    "instructions": [
+      "Bring water to a boil in a sturdy pot.",
+      "Prepare the flour or cooked staple according to the type of swallow.",
+      "Add it gradually while stirring firmly to prevent lumps.",
+      "Continue stirring until smooth, stretchy or firm as appropriate.",
+      "Add a little hot water if needed, cover briefly and steam until fully cooked.",
+      "Serve warm with a Nigerian soup."
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Eba",
+    "category": "Swallows",
+    "description": "Eba, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBOL6ubajHsRpqArULJtJFh-4LnnJtdpPcqqx8aSsVRw&s=10",
+    "ingredients": [
+      "Cassava, yam, wheat, maize or rice flour/staple (depending on the swallow)",
+      "Water"
+    ],
+    "instructions": [
+      "Bring water to a boil in a sturdy pot.",
+      "Prepare the flour or cooked staple according to the type of swallow.",
+      "Add it gradually while stirring firmly to prevent lumps.",
+      "Continue stirring until smooth, stretchy or firm as appropriate.",
+      "Add a little hot water if needed, cover briefly and steam until fully cooked.",
+      "Serve warm with a Nigerian soup."
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Fufu",
+    "category": "Swallows",
+    "description": "Fufu, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDNcwEdSFOPpaFtiGCJPsHtccAutGTgYEatSRn1KX4IA&s=10",
+    "ingredients": [
+      "Cassava, yam, wheat, maize or rice flour/staple (depending on the swallow)",
+      "Water"
+    ],
+    "instructions": [
+      "Bring water to a boil in a sturdy pot.",
+      "Prepare the flour or cooked staple according to the type of swallow.",
+      "Add it gradually while stirring firmly to prevent lumps.",
+      "Continue stirring until smooth, stretchy or firm as appropriate.",
+      "Add a little hot water if needed, cover briefly and steam until fully cooked.",
+      "Serve warm with a Nigerian soup."
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Wheat Swallow",
+    "category": "Swallows",
+    "description": "Wheat Swallow, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTA2ei1YVd4SvoX_HqNzlFG-tQzkAwpIM-8Bnhal4Tww&s=10",
+    "ingredients": [
+      "Cassava, yam, wheat, maize or rice flour/staple (depending on the swallow)",
+      "Water"
+    ],
+    "instructions": [
+      "Bring water to a boil in a sturdy pot.",
+      "Prepare the flour or cooked staple according to the type of swallow.",
+      "Add it gradually while stirring firmly to prevent lumps.",
+      "Continue stirring until smooth, stretchy or firm as appropriate.",
+      "Add a little hot water if needed, cover briefly and steam until fully cooked.",
+      "Serve warm with a Nigerian soup."
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Semolina",
+    "category": "Swallows",
+    "description": "Semolina, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeOUFJm3o1PryuBe0h4hEGnCjEqQEMtHvw2wqmtqwmgA&s=10",
+    "ingredients": [
+      "Cassava, yam, wheat, maize or rice flour/staple (depending on the swallow)",
+      "Water"
+    ],
+    "instructions": [
+      "Bring water to a boil in a sturdy pot.",
+      "Prepare the flour or cooked staple according to the type of swallow.",
+      "Add it gradually while stirring firmly to prevent lumps.",
+      "Continue stirring until smooth, stretchy or firm as appropriate.",
+      "Add a little hot water if needed, cover briefly and steam until fully cooked.",
+      "Serve warm with a Nigerian soup."
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Tuwo Shinkafa",
+    "category": "Swallows",
+    "description": "Tuwo Shinkafa, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlYZY-aQbcEljvDTJmA4kt32iH6OlegscWKyZlnSKJow&s=10",
+    "ingredients": [
+      "Cassava, yam, wheat, maize or rice flour/staple (depending on the swallow)",
+      "Water"
+    ],
+    "instructions": [
+      "Bring water to a boil in a sturdy pot.",
+      "Prepare the flour or cooked staple according to the type of swallow.",
+      "Add it gradually while stirring firmly to prevent lumps.",
+      "Continue stirring until smooth, stretchy or firm as appropriate.",
+      "Add a little hot water if needed, cover briefly and steam until fully cooked.",
+      "Serve warm with a Nigerian soup."
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Tuwo Masara",
+    "category": "Swallows",
+    "description": "Tuwo Masara, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjAZjgGuctB2hXG4d99tqEW81mD6PmIgFn_Hry-I7mgw&s=10",
+    "ingredients": [
+      "Cassava, yam, wheat, maize or rice flour/staple (depending on the swallow)",
+      "Water"
+    ],
+    "instructions": [
+      "Bring water to a boil in a sturdy pot.",
+      "Prepare the flour or cooked staple according to the type of swallow.",
+      "Add it gradually while stirring firmly to prevent lumps.",
+      "Continue stirring until smooth, stretchy or firm as appropriate.",
+      "Add a little hot water if needed, cover briefly and steam until fully cooked.",
+      "Serve warm with a Nigerian soup."
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Starch",
+    "category": "Swallows",
+    "description": "Starch, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOa1K9dGW0gpHoChZU_0-SsURy2kU0GdwaCFGBCq9RyA&s=10",
+    "ingredients": [
+      "Cassava, yam, wheat, maize or rice flour/staple (depending on the swallow)",
+      "Water"
+    ],
+    "instructions": [
+      "Bring water to a boil in a sturdy pot.",
+      "Prepare the flour or cooked staple according to the type of swallow.",
+      "Add it gradually while stirring firmly to prevent lumps.",
+      "Continue stirring until smooth, stretchy or firm as appropriate.",
+      "Add a little hot water if needed, cover briefly and steam until fully cooked.",
+      "Serve warm with a Nigerian soup."
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Iyan",
+    "category": "Swallows",
+    "description": "Iyan, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2r4jxWR07WpwbcoN2B25g44Ehp9elmyDV-aKZEBovzQ&s=10",
+    "ingredients": [
+      "Cassava, yam, wheat, maize or rice flour/staple (depending on the swallow)",
+      "Water"
+    ],
+    "instructions": [
+      "Bring water to a boil in a sturdy pot.",
+      "Prepare the flour or cooked staple according to the type of swallow.",
+      "Add it gradually while stirring firmly to prevent lumps.",
+      "Continue stirring until smooth, stretchy or firm as appropriate.",
+      "Add a little hot water if needed, cover briefly and steam until fully cooked.",
+      "Serve warm with a Nigerian soup."
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Akara",
+    "category": "Breakfast Meals",
+    "description": "Akara, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTseA0iY-aVtLuqSML812XdN--Cyi-7dq8a-ajLcnYbrQ&s=10",
+    "ingredients": [
+      "Main ingredient for the dish (beans, yam, eggs, flour or plantain as appropriate)",
+      "Onion",
+      "Pepper",
+      "Eggs or flour where required",
+      "Vegetable oil or water",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Prepare the main ingredients: peel, wash, soak or mash as appropriate.",
+      "Chop or blend the pepper and onion.",
+      "Combine the ingredients and season to taste.",
+      "Cook using the suitable method for the dish: fry, steam, boil or pan-cook.",
+      "Turn or stir as needed and cook until fully done.",
+      "Serve warm."
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Moi Moi",
+    "category": "Breakfast Meals",
+    "description": "Moi Moi, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcvGKiloDcsKQ36CGr6HvOz0ibEwNYB-3WRliOWCXsag&s=10",
+    "ingredients": [
+      "Main ingredient for the dish (beans, yam, eggs, flour or plantain as appropriate)",
+      "Onion",
+      "Pepper",
+      "Eggs or flour where required",
+      "Vegetable oil or water",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Prepare the main ingredients: peel, wash, soak or mash as appropriate.",
+      "Chop or blend the pepper and onion.",
+      "Combine the ingredients and season to taste.",
+      "Cook using the suitable method for the dish: fry, steam, boil or pan-cook.",
+      "Turn or stir as needed and cook until fully done.",
+      "Serve warm."
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Nigerian Pancakes",
+    "category": "Breakfast Meals",
+    "description": "Nigerian Pancakes, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoP3KcsnNpX2h8sXvRiza-9GVcEEVYyHBbemNE7UKmxw&s=10",
+    "ingredients": [
+      "Main ingredient for the dish (beans, yam, eggs, flour or plantain as appropriate)",
+      "Onion",
+      "Pepper",
+      "Eggs or flour where required",
+      "Vegetable oil or water",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Prepare the main ingredients: peel, wash, soak or mash as appropriate.",
+      "Chop or blend the pepper and onion.",
+      "Combine the ingredients and season to taste.",
+      "Cook using the suitable method for the dish: fry, steam, boil or pan-cook.",
+      "Turn or stir as needed and cook until fully done.",
+      "Serve warm."
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Pap (Akamu)",
+    "category": "Breakfast Meals",
+    "description": "Pap (Akamu), a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTG3dPbzNdHsT7A4Jk6UWgWB6LeE0v_KVrIQxOsse7ahA&s=10",
+    "ingredients": [
+      "Main ingredient for the dish (beans, yam, eggs, flour or plantain as appropriate)",
+      "Onion",
+      "Pepper",
+      "Eggs or flour where required",
+      "Vegetable oil or water",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Prepare the main ingredients: peel, wash, soak or mash as appropriate.",
+      "Chop or blend the pepper and onion.",
+      "Combine the ingredients and season to taste.",
+      "Cook using the suitable method for the dish: fry, steam, boil or pan-cook.",
+      "Turn or stir as needed and cook until fully done.",
+      "Serve warm."
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Bread and Egg",
+    "category": "Breakfast Meals",
+    "description": "Bread and Egg, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRV3jxBVo7TnvCE_W9GYpaP8bN0bkZdJbiaz1Y13HvHg&s=10",
+    "ingredients": [
+      "Main ingredient for the dish (beans, yam, eggs, flour or plantain as appropriate)",
+      "Onion",
+      "Pepper",
+      "Eggs or flour where required",
+      "Vegetable oil or water",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Prepare the main ingredients: peel, wash, soak or mash as appropriate.",
+      "Chop or blend the pepper and onion.",
+      "Combine the ingredients and season to taste.",
+      "Cook using the suitable method for the dish: fry, steam, boil or pan-cook.",
+      "Turn or stir as needed and cook until fully done.",
+      "Serve warm."
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Yam and Egg Sauce",
+    "category": "Breakfast Meals",
+    "description": "Yam and Egg Sauce, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZtFkBUNurKqkm8rS9rlbvD3vsKnFQuZvhCdISybeVng&s=10",
+    "ingredients": [
+      "Main ingredient for the dish (beans, yam, eggs, flour or plantain as appropriate)",
+      "Onion",
+      "Pepper",
+      "Eggs or flour where required",
+      "Vegetable oil or water",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Prepare the main ingredients: peel, wash, soak or mash as appropriate.",
+      "Chop or blend the pepper and onion.",
+      "Combine the ingredients and season to taste.",
+      "Cook using the suitable method for the dish: fry, steam, boil or pan-cook.",
+      "Turn or stir as needed and cook until fully done.",
+      "Serve warm."
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Boiled Yam and Sauce",
+    "category": "Breakfast Meals",
+    "description": "Boiled Yam and Sauce, a Nigerian favourite prepared with familiar local ingredients.",
+    "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIv5eTTiX9WDDYQkPKgk2MGT_qpmLuxrpyrParNkmDCA&s=10",
+    "ingredients": [
+      "Main ingredient for the dish (beans, yam, eggs, flour or plantain as appropriate)",
+      "Onion",
+      "Pepper",
+      "Eggs or flour where required",
+      "Vegetable oil or water",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Prepare the main ingredients: peel, wash, soak or mash as appropriate.",
+      "Chop or blend the pepper and onion.",
+      "Combine the ingredients and season to taste.",
+      "Cook using the suitable method for the dish: fry, steam, boil or pan-cook.",
+      "Turn or stir as needed and cook until fully done.",
+      "Serve warm."
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Fried Plantain and Eggs",
+    "category": "Breakfast Meals",
+    "description": "Fried Plantain and Eggs, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSztCueQVqNgTfRfkenL51VDPhSNCw3XZuiLYlXXmew5A&s=10",
+    "ingredients": [
+      "Main ingredient for the dish (beans, yam, eggs, flour or plantain as appropriate)",
+      "Onion",
+      "Pepper",
+      "Eggs or flour where required",
+      "Vegetable oil or water",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Prepare the main ingredients: peel, wash, soak or mash as appropriate.",
+      "Chop or blend the pepper and onion.",
+      "Combine the ingredients and season to taste.",
+      "Cook using the suitable method for the dish: fry, steam, boil or pan-cook.",
+      "Turn or stir as needed and cook until fully done.",
+      "Serve warm."
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Masa",
+    "category": "Breakfast Meals",
+    "description": "Masa, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5ZVCDbcomZKAeyJSBbiUMypS8vl8xmvLNKt7UjU_wBw&s=10",
+    "ingredients": [
+      "Main ingredient for the dish (beans, yam, eggs, flour or plantain as appropriate)",
+      "Onion",
+      "Pepper",
+      "Eggs or flour where required",
+      "Vegetable oil or water",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Prepare the main ingredients: peel, wash, soak or mash as appropriate.",
+      "Chop or blend the pepper and onion.",
+      "Combine the ingredients and season to taste.",
+      "Cook using the suitable method for the dish: fry, steam, boil or pan-cook.",
+      "Turn or stir as needed and cook until fully done.",
+      "Serve warm."
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Ogi and Akara",
+    "category": "Breakfast Meals",
+    "description": "Ogi and Akara, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM-2Uqkqca0FYjuRzv72-bwrZzQvOotAS2eLw91FvzDQ&s=10",
+    "ingredients": [
+      "Main ingredient for the dish (beans, yam, eggs, flour or plantain as appropriate)",
+      "Onion",
+      "Pepper",
+      "Eggs or flour where required",
+      "Vegetable oil or water",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Prepare the main ingredients: peel, wash, soak or mash as appropriate.",
+      "Chop or blend the pepper and onion.",
+      "Combine the ingredients and season to taste.",
+      "Cook using the suitable method for the dish: fry, steam, boil or pan-cook.",
+      "Turn or stir as needed and cook until fully done.",
+      "Serve warm."
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Puff Puff",
+    "category": "Nigerian Snacks",
+    "description": "Puff Puff, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD927vkCIIMPwEzkCOdK8pl0FGe16Xdqi0HazRja7REQ&s=10",
+    "ingredients": [
+      "Flour or the main snack base",
+      "Sugar",
+      "Butter or margarine",
+      "Yeast or baking powder where required",
+      "Egg",
+      "Milk or water",
+      "Salt",
+      "Filling such as seasoned meat or fish where appropriate",
+      "Vegetable oil for frying where needed"
+    ],
+    "instructions": [
+      "Measure and combine the dry ingredients in a bowl.",
+      "Rub in butter where required, then add the wet ingredients gradually.",
+      "Mix into a smooth dough or batter; allow it to rest or rise if the recipe requires it.",
+      "Shape the mixture and add filling where appropriate.",
+      "Bake or fry until cooked through and golden, depending on the snack.",
+      "Cool slightly before serving."
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Chin Chin",
+    "category": "Nigerian Snacks",
+    "description": "Chin Chin, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWonOG8kpE4uOLRDt2KoQs1XF7PHqSm__aq9o7gbFjbA&s=10",
+    "ingredients": [
+      "Flour or the main snack base",
+      "Sugar",
+      "Butter or margarine",
+      "Yeast or baking powder where required",
+      "Egg",
+      "Milk or water",
+      "Salt",
+      "Filling such as seasoned meat or fish where appropriate",
+      "Vegetable oil for frying where needed"
+    ],
+    "instructions": [
+      "Measure and combine the dry ingredients in a bowl.",
+      "Rub in butter where required, then add the wet ingredients gradually.",
+      "Mix into a smooth dough or batter; allow it to rest or rise if the recipe requires it.",
+      "Shape the mixture and add filling where appropriate.",
+      "Bake or fry until cooked through and golden, depending on the snack.",
+      "Cool slightly before serving."
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Meat Pie",
+    "category": "Nigerian Snacks",
+    "description": "Meat Pie, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ8BYO_grwnDI5FdplrLdt2jR0_vsrk0LXn2b7YUEZ1g&s=10",
+    "ingredients": [
+      "Flour or the main snack base",
+      "Sugar",
+      "Butter or margarine",
+      "Yeast or baking powder where required",
+      "Egg",
+      "Milk or water",
+      "Salt",
+      "Filling such as seasoned meat or fish where appropriate",
+      "Vegetable oil for frying where needed"
+    ],
+    "instructions": [
+      "Measure and combine the dry ingredients in a bowl.",
+      "Rub in butter where required, then add the wet ingredients gradually.",
+      "Mix into a smooth dough or batter; allow it to rest or rise if the recipe requires it.",
+      "Shape the mixture and add filling where appropriate.",
+      "Bake or fry until cooked through and golden, depending on the snack.",
+      "Cool slightly before serving."
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Chicken Pie",
+    "category": "Nigerian Snacks",
+    "description": "Chicken Pie, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSulmufgxoLmyeauYu7aA3xdxtKy7parwN1DbUzqtmw6w&s=10",
+    "ingredients": [
+      "Flour or the main snack base",
+      "Sugar",
+      "Butter or margarine",
+      "Yeast or baking powder where required",
+      "Egg",
+      "Milk or water",
+      "Salt",
+      "Filling such as seasoned meat or fish where appropriate",
+      "Vegetable oil for frying where needed"
+    ],
+    "instructions": [
+      "Measure and combine the dry ingredients in a bowl.",
+      "Rub in butter where required, then add the wet ingredients gradually.",
+      "Mix into a smooth dough or batter; allow it to rest or rise if the recipe requires it.",
+      "Shape the mixture and add filling where appropriate.",
+      "Bake or fry until cooked through and golden, depending on the snack.",
+      "Cool slightly before serving."
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Fish Roll",
+    "category": "Nigerian Snacks",
+    "description": "Fish Roll, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk2QclkEWeFrAuHjA7stq6E2Zsixte1xD3Lx6DKvHusA&s=10",
+    "ingredients": [
+      "Flour or the main snack base",
+      "Sugar",
+      "Butter or margarine",
+      "Yeast or baking powder where required",
+      "Egg",
+      "Milk or water",
+      "Salt",
+      "Filling such as seasoned meat or fish where appropriate",
+      "Vegetable oil for frying where needed"
+    ],
+    "instructions": [
+      "Measure and combine the dry ingredients in a bowl.",
+      "Rub in butter where required, then add the wet ingredients gradually.",
+      "Mix into a smooth dough or batter; allow it to rest or rise if the recipe requires it.",
+      "Shape the mixture and add filling where appropriate.",
+      "Bake or fry until cooked through and golden, depending on the snack.",
+      "Cool slightly before serving."
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Sausage Roll",
+    "category": "Nigerian Snacks",
+    "description": "Sausage Roll, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7xCwlBmG-zM3vEhSSeYSZ-Mv2JbP8czDE-f4_jNO0GA&s=10",
+    "ingredients": [
+      "Flour or the main snack base",
+      "Sugar",
+      "Butter or margarine",
+      "Yeast or baking powder where required",
+      "Egg",
+      "Milk or water",
+      "Salt",
+      "Filling such as seasoned meat or fish where appropriate",
+      "Vegetable oil for frying where needed"
+    ],
+    "instructions": [
+      "Measure and combine the dry ingredients in a bowl.",
+      "Rub in butter where required, then add the wet ingredients gradually.",
+      "Mix into a smooth dough or batter; allow it to rest or rise if the recipe requires it.",
+      "Shape the mixture and add filling where appropriate.",
+      "Bake or fry until cooked through and golden, depending on the snack.",
+      "Cool slightly before serving."
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Egg Roll",
+    "category": "Nigerian Snacks",
+    "description": "Egg Roll, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRIQuM3lTCmqKC4VCyd8VnQgLX0gqjLmmzlMiMzIL20w&s=10",
+    "ingredients": [
+      "Flour or the main snack base",
+      "Sugar",
+      "Butter or margarine",
+      "Yeast or baking powder where required",
+      "Egg",
+      "Milk or water",
+      "Salt",
+      "Filling such as seasoned meat or fish where appropriate",
+      "Vegetable oil for frying where needed"
+    ],
+    "instructions": [
+      "Measure and combine the dry ingredients in a bowl.",
+      "Rub in butter where required, then add the wet ingredients gradually.",
+      "Mix into a smooth dough or batter; allow it to rest or rise if the recipe requires it.",
+      "Shape the mixture and add filling where appropriate.",
+      "Bake or fry until cooked through and golden, depending on the snack.",
+      "Cool slightly before serving."
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Nigerian Buns",
+    "category": "Nigerian Snacks",
+    "description": "Nigerian Buns, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbvW3j0ld_UxeOotU8KfUwO3t0zlB-D_GTS_39SPKw0w&s=10",
+    "ingredients": [
+      "Flour or the main snack base",
+      "Sugar",
+      "Butter or margarine",
+      "Yeast or baking powder where required",
+      "Egg",
+      "Milk or water",
+      "Salt",
+      "Filling such as seasoned meat or fish where appropriate",
+      "Vegetable oil for frying where needed"
+    ],
+    "instructions": [
+      "Measure and combine the dry ingredients in a bowl.",
+      "Rub in butter where required, then add the wet ingredients gradually.",
+      "Mix into a smooth dough or batter; allow it to rest or rise if the recipe requires it.",
+      "Shape the mixture and add filling where appropriate.",
+      "Bake or fry until cooked through and golden, depending on the snack.",
+      "Cool slightly before serving."
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Doughnuts",
+    "category": "Nigerian Snacks",
+    "description": "Doughnuts, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvduS_ZsCNO6lS9-iPv9_SpaIrqR4jYHGW4wQFOys_IQ&s=10",
+    "ingredients": [
+      "Flour or the main snack base",
+      "Sugar",
+      "Butter or margarine",
+      "Yeast or baking powder where required",
+      "Egg",
+      "Milk or water",
+      "Salt",
+      "Filling such as seasoned meat or fish where appropriate",
+      "Vegetable oil for frying where needed"
+    ],
+    "instructions": [
+      "Measure and combine the dry ingredients in a bowl.",
+      "Rub in butter where required, then add the wet ingredients gradually.",
+      "Mix into a smooth dough or batter; allow it to rest or rise if the recipe requires it.",
+      "Shape the mixture and add filling where appropriate.",
+      "Bake or fry until cooked through and golden, depending on the snack.",
+      "Cool slightly before serving."
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Kuli Kuli",
+    "category": "Nigerian Snacks",
+    "description": "Kuli Kuli, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoWmf_KSk3-Zr4G_p6j0qoKUUgAqRnkV8V2DN3kLDUOg&s=10",
+    "ingredients": [
+      "Flour or the main snack base",
+      "Sugar",
+      "Butter or margarine",
+      "Yeast or baking powder where required",
+      "Egg",
+      "Milk or water",
+      "Salt",
+      "Filling such as seasoned meat or fish where appropriate",
+      "Vegetable oil for frying where needed"
+    ],
+    "instructions": [
+      "Measure and combine the dry ingredients in a bowl.",
+      "Rub in butter where required, then add the wet ingredients gradually.",
+      "Mix into a smooth dough or batter; allow it to rest or rise if the recipe requires it.",
+      "Shape the mixture and add filling where appropriate.",
+      "Bake or fry until cooked through and golden, depending on the snack.",
+      "Cool slightly before serving."
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Nigerian Suya",
+    "category": "Meat and Chicken Dishes",
+    "description": "Nigerian Suya, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ1Jk9mNzxzfTsSCZ4VLWwqAxwUaGMzbhxjNez1BSa2g&s=10",
+    "ingredients": [
+      "Beef, goat meat, chicken or turkey",
+      "Onion",
+      "Scotch bonnet pepper",
+      "Vegetable oil",
+      "Suya spice or other suitable seasoning",
+      "Salt",
+      "Stock cubes or seasoning",
+      "Garlic and ginger"
+    ],
+    "instructions": [
+      "Clean and cut the meat into suitable pieces.",
+      "Season with onion, pepper, garlic, ginger, salt and the appropriate spice.",
+      "Allow the seasoning to coat the meat.",
+      "Cook by grilling, roasting, frying or simmering, depending on the dish, until thoroughly cooked.",
+      "For sauced versions, prepare the pepper sauce and toss the cooked meat in it.",
+      "Serve hot."
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Asun",
+    "category": "Meat and Chicken Dishes",
+    "description": "Asun, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9PQXUt7r_Ej_6ocpJ6_HPqW-gwZ-qykq6Ttfgt0xt_Q&s=10",
+    "ingredients": [
+      "Beef, goat meat, chicken or turkey",
+      "Onion",
+      "Scotch bonnet pepper",
+      "Vegetable oil",
+      "Suya spice or other suitable seasoning",
+      "Salt",
+      "Stock cubes or seasoning",
+      "Garlic and ginger"
+    ],
+    "instructions": [
+      "Clean and cut the meat into suitable pieces.",
+      "Season with onion, pepper, garlic, ginger, salt and the appropriate spice.",
+      "Allow the seasoning to coat the meat.",
+      "Cook by grilling, roasting, frying or simmering, depending on the dish, until thoroughly cooked.",
+      "For sauced versions, prepare the pepper sauce and toss the cooked meat in it.",
+      "Serve hot."
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Peppered Chicken",
+    "category": "Meat and Chicken Dishes",
+    "description": "Peppered Chicken, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBxN4nmN5CWXX2qCc7Jsvgd5kP6N1StPFr_KRCr0hOrA&s=10",
+    "ingredients": [
+      "Beef, goat meat, chicken or turkey",
+      "Onion",
+      "Scotch bonnet pepper",
+      "Vegetable oil",
+      "Suya spice or other suitable seasoning",
+      "Salt",
+      "Stock cubes or seasoning",
+      "Garlic and ginger"
+    ],
+    "instructions": [
+      "Clean and cut the meat into suitable pieces.",
+      "Season with onion, pepper, garlic, ginger, salt and the appropriate spice.",
+      "Allow the seasoning to coat the meat.",
+      "Cook by grilling, roasting, frying or simmering, depending on the dish, until thoroughly cooked.",
+      "For sauced versions, prepare the pepper sauce and toss the cooked meat in it.",
+      "Serve hot."
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Peppered Turkey",
+    "category": "Meat and Chicken Dishes",
+    "description": "Peppered Turkey, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwgoIJQ26nfq1M5viBr0cvqlAYlrU4nBuc6WJLDfi1Qw&s=10",
+    "ingredients": [
+      "Beef, goat meat, chicken or turkey",
+      "Onion",
+      "Scotch bonnet pepper",
+      "Vegetable oil",
+      "Suya spice or other suitable seasoning",
+      "Salt",
+      "Stock cubes or seasoning",
+      "Garlic and ginger"
+    ],
+    "instructions": [
+      "Clean and cut the meat into suitable pieces.",
+      "Season with onion, pepper, garlic, ginger, salt and the appropriate spice.",
+      "Allow the seasoning to coat the meat.",
+      "Cook by grilling, roasting, frying or simmering, depending on the dish, until thoroughly cooked.",
+      "For sauced versions, prepare the pepper sauce and toss the cooked meat in it.",
+      "Serve hot."
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Nigerian Beef Stew",
+    "category": "Meat and Chicken Dishes",
+    "description": "Nigerian Beef Stew, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRivivPLZlNcKCwMw9xQpP7XWK4fncCQwap4TiXVOByzA&s=10",
+    "ingredients": [
+      "Beef, goat meat, chicken or turkey",
+      "Onion",
+      "Scotch bonnet pepper",
+      "Vegetable oil",
+      "Suya spice or other suitable seasoning",
+      "Salt",
+      "Stock cubes or seasoning",
+      "Garlic and ginger"
+    ],
+    "instructions": [
+      "Clean and cut the meat into suitable pieces.",
+      "Season with onion, pepper, garlic, ginger, salt and the appropriate spice.",
+      "Allow the seasoning to coat the meat.",
+      "Cook by grilling, roasting, frying or simmering, depending on the dish, until thoroughly cooked.",
+      "For sauced versions, prepare the pepper sauce and toss the cooked meat in it.",
+      "Serve hot."
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Chicken Stew",
+    "category": "Meat and Chicken Dishes",
+    "description": "Chicken Stew, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi0tRr0xlVoUP9gAFU-8jUR8G2743xixWnoEX-FFwtUw&s=10",
+    "ingredients": [
+      "Beef, goat meat, chicken or turkey",
+      "Onion",
+      "Scotch bonnet pepper",
+      "Vegetable oil",
+      "Suya spice or other suitable seasoning",
+      "Salt",
+      "Stock cubes or seasoning",
+      "Garlic and ginger"
+    ],
+    "instructions": [
+      "Clean and cut the meat into suitable pieces.",
+      "Season with onion, pepper, garlic, ginger, salt and the appropriate spice.",
+      "Allow the seasoning to coat the meat.",
+      "Cook by grilling, roasting, frying or simmering, depending on the dish, until thoroughly cooked.",
+      "For sauced versions, prepare the pepper sauce and toss the cooked meat in it.",
+      "Serve hot."
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Nigerian Grilled Chicken",
+    "category": "Meat and Chicken Dishes",
+    "description": "Nigerian Grilled Chicken, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa-WceDPFYUbmS03pXCMlIyxVLwH5WebqjVi1wHDo8-w&s=10",
+    "ingredients": [
+      "Beef, goat meat, chicken or turkey",
+      "Onion",
+      "Scotch bonnet pepper",
+      "Vegetable oil",
+      "Suya spice or other suitable seasoning",
+      "Salt",
+      "Stock cubes or seasoning",
+      "Garlic and ginger"
+    ],
+    "instructions": [
+      "Clean and cut the meat into suitable pieces.",
+      "Season with onion, pepper, garlic, ginger, salt and the appropriate spice.",
+      "Allow the seasoning to coat the meat.",
+      "Cook by grilling, roasting, frying or simmering, depending on the dish, until thoroughly cooked.",
+      "For sauced versions, prepare the pepper sauce and toss the cooked meat in it.",
+      "Serve hot."
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Gizdodo",
+    "category": "Meat and Chicken Dishes",
+    "description": "Gizdodo, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSFhhF_uqsXZbXbt20N3GkRRzJFLb9UBRt6eB6yeVn2g&s=10",
+    "ingredients": [
+      "Beef, goat meat, chicken or turkey",
+      "Onion",
+      "Scotch bonnet pepper",
+      "Vegetable oil",
+      "Suya spice or other suitable seasoning",
+      "Salt",
+      "Stock cubes or seasoning",
+      "Garlic and ginger"
+    ],
+    "instructions": [
+      "Clean and cut the meat into suitable pieces.",
+      "Season with onion, pepper, garlic, ginger, salt and the appropriate spice.",
+      "Allow the seasoning to coat the meat.",
+      "Cook by grilling, roasting, frying or simmering, depending on the dish, until thoroughly cooked.",
+      "For sauced versions, prepare the pepper sauce and toss the cooked meat in it.",
+      "Serve hot."
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Kilishi",
+    "category": "Meat and Chicken Dishes",
+    "description": "Kilishi, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ__zess6jdlPfamr6PPK9XodU2b3N21X6PYLYInsRDeQ&s=10",
+    "ingredients": [
+      "Beef, goat meat, chicken or turkey",
+      "Onion",
+      "Scotch bonnet pepper",
+      "Vegetable oil",
+      "Suya spice or other suitable seasoning",
+      "Salt",
+      "Stock cubes or seasoning",
+      "Garlic and ginger"
+    ],
+    "instructions": [
+      "Clean and cut the meat into suitable pieces.",
+      "Season with onion, pepper, garlic, ginger, salt and the appropriate spice.",
+      "Allow the seasoning to coat the meat.",
+      "Cook by grilling, roasting, frying or simmering, depending on the dish, until thoroughly cooked.",
+      "For sauced versions, prepare the pepper sauce and toss the cooked meat in it.",
+      "Serve hot."
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Peppered Beef",
+    "category": "Meat and Chicken Dishes",
+    "description": "Peppered Beef, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHfYIqrpfFRWPNp97ppAcKFfelDyFDCP3bwqutLGw3MA&s=10",
+    "ingredients": [
+      "Beef, goat meat, chicken or turkey",
+      "Onion",
+      "Scotch bonnet pepper",
+      "Vegetable oil",
+      "Suya spice or other suitable seasoning",
+      "Salt",
+      "Stock cubes or seasoning",
+      "Garlic and ginger"
+    ],
+    "instructions": [
+      "Clean and cut the meat into suitable pieces.",
+      "Season with onion, pepper, garlic, ginger, salt and the appropriate spice.",
+      "Allow the seasoning to coat the meat.",
+      "Cook by grilling, roasting, frying or simmering, depending on the dish, until thoroughly cooked.",
+      "For sauced versions, prepare the pepper sauce and toss the cooked meat in it.",
+      "Serve hot."
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Catfish Pepper Soup",
+    "category": "Fish and Seafood Dishes",
+    "description": "Catfish Pepper Soup, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShd8UAIVmJ4pWljszKHaB4CUzUZ3EvcTzeScNq-mWRMA&s=10",
+    "ingredients": [
+      "Fresh fish or prawns",
+      "Tomatoes",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil or palm oil",
+      "Crayfish or seafood stock",
+      "Salt and seasoning",
+      "Fresh herbs where appropriate"
+    ],
+    "instructions": [
+      "Clean the fish or seafood carefully and season lightly.",
+      "Blend or chop the tomatoes, peppers and onion.",
+      "Heat oil and cook the pepper mixture until softened and fragrant.",
+      "Add stock or water and season to taste.",
+      "Add the fish or seafood gently and simmer until fully cooked.",
+      "Avoid stirring roughly; taste and serve hot."
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Fish Stew",
+    "category": "Fish and Seafood Dishes",
+    "description": "Fish Stew, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOc805MhsBDYi6Qlv9sZujZdK-gLABZ8Po1jiq39VirA&s=10",
+    "ingredients": [
+      "Fresh fish or prawns",
+      "Tomatoes",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil or palm oil",
+      "Crayfish or seafood stock",
+      "Salt and seasoning",
+      "Fresh herbs where appropriate"
+    ],
+    "instructions": [
+      "Clean the fish or seafood carefully and season lightly.",
+      "Blend or chop the tomatoes, peppers and onion.",
+      "Heat oil and cook the pepper mixture until softened and fragrant.",
+      "Add stock or water and season to taste.",
+      "Add the fish or seafood gently and simmer until fully cooked.",
+      "Avoid stirring roughly; taste and serve hot."
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Grilled Tilapia",
+    "category": "Fish and Seafood Dishes",
+    "description": "Grilled Tilapia, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNK12KlMfHy9b7SbGpC2xKpAT5z3RtBfQxPG8wgLd3yw&s=10",
+    "ingredients": [
+      "Fresh fish or prawns",
+      "Tomatoes",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil or palm oil",
+      "Crayfish or seafood stock",
+      "Salt and seasoning",
+      "Fresh herbs where appropriate"
+    ],
+    "instructions": [
+      "Clean the fish or seafood carefully and season lightly.",
+      "Blend or chop the tomatoes, peppers and onion.",
+      "Heat oil and cook the pepper mixture until softened and fragrant.",
+      "Add stock or water and season to taste.",
+      "Add the fish or seafood gently and simmer until fully cooked.",
+      "Avoid stirring roughly; taste and serve hot."
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Nigerian Grilled Catfish",
+    "category": "Fish and Seafood Dishes",
+    "description": "Nigerian Grilled Catfish, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpPQSwFsw0w8LADi6yEyB2FRzCeK_wgadnPMLd_ylJVw&s=10",
+    "ingredients": [
+      "Fresh fish or prawns",
+      "Tomatoes",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil or palm oil",
+      "Crayfish or seafood stock",
+      "Salt and seasoning",
+      "Fresh herbs where appropriate"
+    ],
+    "instructions": [
+      "Clean the fish or seafood carefully and season lightly.",
+      "Blend or chop the tomatoes, peppers and onion.",
+      "Heat oil and cook the pepper mixture until softened and fragrant.",
+      "Add stock or water and season to taste.",
+      "Add the fish or seafood gently and simmer until fully cooked.",
+      "Avoid stirring roughly; taste and serve hot."
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Fisherman's Soup",
+    "category": "Fish and Seafood Dishes",
+    "description": "Fisherman's Soup, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSivViVMmj7bPQiSVDr5S275QlcucXYEnxQxm-hpdG52w&s=10",
+    "ingredients": [
+      "Fresh fish or prawns",
+      "Tomatoes",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil or palm oil",
+      "Crayfish or seafood stock",
+      "Salt and seasoning",
+      "Fresh herbs where appropriate"
+    ],
+    "instructions": [
+      "Clean the fish or seafood carefully and season lightly.",
+      "Blend or chop the tomatoes, peppers and onion.",
+      "Heat oil and cook the pepper mixture until softened and fragrant.",
+      "Add stock or water and season to taste.",
+      "Add the fish or seafood gently and simmer until fully cooked.",
+      "Avoid stirring roughly; taste and serve hot."
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Fresh Fish Pepper Soup",
+    "category": "Fish and Seafood Dishes",
+    "description": "Fresh Fish Pepper Soup, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN5VYC_b9hvu1gfqh2s4nYeLI45RyfpkwvR34-lSKq1Q&s=10",
+    "ingredients": [
+      "Fresh fish or prawns",
+      "Tomatoes",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil or palm oil",
+      "Crayfish or seafood stock",
+      "Salt and seasoning",
+      "Fresh herbs where appropriate"
+    ],
+    "instructions": [
+      "Clean the fish or seafood carefully and season lightly.",
+      "Blend or chop the tomatoes, peppers and onion.",
+      "Heat oil and cook the pepper mixture until softened and fragrant.",
+      "Add stock or water and season to taste.",
+      "Add the fish or seafood gently and simmer until fully cooked.",
+      "Avoid stirring roughly; taste and serve hot."
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Peppered Fish",
+    "category": "Fish and Seafood Dishes",
+    "description": "Peppered Fish, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZlalYn2xIUI-yqm_TsEN41nsMs6dhWF508c0iXmau6g&s=10",
+    "ingredients": [
+      "Fresh fish or prawns",
+      "Tomatoes",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil or palm oil",
+      "Crayfish or seafood stock",
+      "Salt and seasoning",
+      "Fresh herbs where appropriate"
+    ],
+    "instructions": [
+      "Clean the fish or seafood carefully and season lightly.",
+      "Blend or chop the tomatoes, peppers and onion.",
+      "Heat oil and cook the pepper mixture until softened and fragrant.",
+      "Add stock or water and season to taste.",
+      "Add the fish or seafood gently and simmer until fully cooked.",
+      "Avoid stirring roughly; taste and serve hot."
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Fish Sauce",
+    "category": "Fish and Seafood Dishes",
+    "description": "Fish Sauce, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUg8CbMzXTQ5qzmoW1XUV-MWpm8H7HjY2CJlsvrPfC3w&s=10",
+    "ingredients": [
+      "Fresh fish or prawns",
+      "Tomatoes",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil or palm oil",
+      "Crayfish or seafood stock",
+      "Salt and seasoning",
+      "Fresh herbs where appropriate"
+    ],
+    "instructions": [
+      "Clean the fish or seafood carefully and season lightly.",
+      "Blend or chop the tomatoes, peppers and onion.",
+      "Heat oil and cook the pepper mixture until softened and fragrant.",
+      "Add stock or water and season to taste.",
+      "Add the fish or seafood gently and simmer until fully cooked.",
+      "Avoid stirring roughly; taste and serve hot."
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Baked Fish",
+    "category": "Fish and Seafood Dishes",
+    "description": "Baked Fish, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnO9q5IybTI93SeFDJMMNcpTlOdLWbUlou-bWyw_cS2g&s=10",
+    "ingredients": [
+      "Fresh fish or prawns",
+      "Tomatoes",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil or palm oil",
+      "Crayfish or seafood stock",
+      "Salt and seasoning",
+      "Fresh herbs where appropriate"
+    ],
+    "instructions": [
+      "Clean the fish or seafood carefully and season lightly.",
+      "Blend or chop the tomatoes, peppers and onion.",
+      "Heat oil and cook the pepper mixture until softened and fragrant.",
+      "Add stock or water and season to taste.",
+      "Add the fish or seafood gently and simmer until fully cooked.",
+      "Avoid stirring roughly; taste and serve hot."
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Nigerian Prawn Pepper Soup",
+    "category": "Fish and Seafood Dishes",
+    "description": "Nigerian Prawn Pepper Soup, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJD-Gf6W-YiNCRRuVldLHMYxbohCDmUAOVPHdIN_l7Lg&s=10",
+    "ingredients": [
+      "Fresh fish or prawns",
+      "Tomatoes",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil or palm oil",
+      "Crayfish or seafood stock",
+      "Salt and seasoning",
+      "Fresh herbs where appropriate"
+    ],
+    "instructions": [
+      "Clean the fish or seafood carefully and season lightly.",
+      "Blend or chop the tomatoes, peppers and onion.",
+      "Heat oil and cook the pepper mixture until softened and fragrant.",
+      "Add stock or water and season to taste.",
+      "Add the fish or seafood gently and simmer until fully cooked.",
+      "Avoid stirring roughly; taste and serve hot."
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Abacha (African Salad)",
+    "category": "Traditional Nigerian Dishes",
+    "description": "Abacha (African Salad), a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxAf_zMXT4DegVL5JML0DELkX4V1g6y3bgIzX_NRWvFg&s=10",
+    "ingredients": [
+      "Traditional main ingredient for the dish",
+      "Palm oil",
+      "Pepper",
+      "Onion",
+      "Crayfish",
+      "Locust beans or traditional seasoning where appropriate",
+      "Leafy vegetables where required",
+      "Salt"
+    ],
+    "instructions": [
+      "Prepare the main ingredient according to the dish: wash, peel, soak, grate or cook as needed.",
+      "Prepare the pepper, vegetables and other ingredients.",
+      "Heat or combine the palm oil and seasonings as the dish requires.",
+      "Add the main ingredient and mix carefully.",
+      "Cook or assemble until the ingredients are tender and flavours combine.",
+      "Taste, adjust seasoning and serve."
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Nkwobi",
+    "category": "Traditional Nigerian Dishes",
+    "description": "Nkwobi, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-LEh2RkGdhcm5o6EL1emK3L7qkPhWBEJMPXOjJF_uBg&s=10",
+    "ingredients": [
+      "Traditional main ingredient for the dish",
+      "Palm oil",
+      "Pepper",
+      "Onion",
+      "Crayfish",
+      "Locust beans or traditional seasoning where appropriate",
+      "Leafy vegetables where required",
+      "Salt"
+    ],
+    "instructions": [
+      "Prepare the main ingredient according to the dish: wash, peel, soak, grate or cook as needed.",
+      "Prepare the pepper, vegetables and other ingredients.",
+      "Heat or combine the palm oil and seasonings as the dish requires.",
+      "Add the main ingredient and mix carefully.",
+      "Cook or assemble until the ingredients are tender and flavours combine.",
+      "Taste, adjust seasoning and serve."
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Isi Ewu",
+    "category": "Traditional Nigerian Dishes",
+    "description": "Isi Ewu, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4ZYiydAG-8I3ioRpvpGn6Oecc1UqvTiyqKgm9ImvqxQ&s=10",
+    "ingredients": [
+      "Traditional main ingredient for the dish",
+      "Palm oil",
+      "Pepper",
+      "Onion",
+      "Crayfish",
+      "Locust beans or traditional seasoning where appropriate",
+      "Leafy vegetables where required",
+      "Salt"
+    ],
+    "instructions": [
+      "Prepare the main ingredient according to the dish: wash, peel, soak, grate or cook as needed.",
+      "Prepare the pepper, vegetables and other ingredients.",
+      "Heat or combine the palm oil and seasonings as the dish requires.",
+      "Add the main ingredient and mix carefully.",
+      "Cook or assemble until the ingredients are tender and flavours combine.",
+      "Taste, adjust seasoning and serve."
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Ekpang Nkukwo",
+    "category": "Traditional Nigerian Dishes",
+    "description": "Ekpang Nkukwo, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjPY01SsQWcwkkcuHfWvxDVSlpA-jRkaFGRUpQor1vcQ&s=10",
+    "ingredients": [
+      "Traditional main ingredient for the dish",
+      "Palm oil",
+      "Pepper",
+      "Onion",
+      "Crayfish",
+      "Locust beans or traditional seasoning where appropriate",
+      "Leafy vegetables where required",
+      "Salt"
+    ],
+    "instructions": [
+      "Prepare the main ingredient according to the dish: wash, peel, soak, grate or cook as needed.",
+      "Prepare the pepper, vegetables and other ingredients.",
+      "Heat or combine the palm oil and seasonings as the dish requires.",
+      "Add the main ingredient and mix carefully.",
+      "Cook or assemble until the ingredients are tender and flavours combine.",
+      "Taste, adjust seasoning and serve."
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Ikokore",
+    "category": "Traditional Nigerian Dishes",
+    "description": "Ikokore, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROKvjJ1diIgZgz4WRh85Htg4ZdG1dI1lDq6W3KE-Sn5A&s=10",
+    "ingredients": [
+      "Traditional main ingredient for the dish",
+      "Palm oil",
+      "Pepper",
+      "Onion",
+      "Crayfish",
+      "Locust beans or traditional seasoning where appropriate",
+      "Leafy vegetables where required",
+      "Salt"
+    ],
+    "instructions": [
+      "Prepare the main ingredient according to the dish: wash, peel, soak, grate or cook as needed.",
+      "Prepare the pepper, vegetables and other ingredients.",
+      "Heat or combine the palm oil and seasonings as the dish requires.",
+      "Add the main ingredient and mix carefully.",
+      "Cook or assemble until the ingredients are tender and flavours combine.",
+      "Taste, adjust seasoning and serve."
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Ukwa",
+    "category": "Traditional Nigerian Dishes",
+    "description": "Ukwa, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV7YB4amW-vn_oXQ9l3xpcCaBGavgcoDH3KOuY8fKYQg&s=10",
+    "ingredients": [
+      "Traditional main ingredient for the dish",
+      "Palm oil",
+      "Pepper",
+      "Onion",
+      "Crayfish",
+      "Locust beans or traditional seasoning where appropriate",
+      "Leafy vegetables where required",
+      "Salt"
+    ],
+    "instructions": [
+      "Prepare the main ingredient according to the dish: wash, peel, soak, grate or cook as needed.",
+      "Prepare the pepper, vegetables and other ingredients.",
+      "Heat or combine the palm oil and seasonings as the dish requires.",
+      "Add the main ingredient and mix carefully.",
+      "Cook or assemble until the ingredients are tender and flavours combine.",
+      "Taste, adjust seasoning and serve."
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Ewa Agoyin",
+    "category": "Traditional Nigerian Dishes",
+    "description": "Ewa Agoyin, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzi0LOU9J-up50l4Hc_Q5htBxDNZ9gZvctcARcdRAidw&s=10",
+    "ingredients": [
+      "Traditional main ingredient for the dish",
+      "Palm oil",
+      "Pepper",
+      "Onion",
+      "Crayfish",
+      "Locust beans or traditional seasoning where appropriate",
+      "Leafy vegetables where required",
+      "Salt"
+    ],
+    "instructions": [
+      "Prepare the main ingredient according to the dish: wash, peel, soak, grate or cook as needed.",
+      "Prepare the pepper, vegetables and other ingredients.",
+      "Heat or combine the palm oil and seasonings as the dish requires.",
+      "Add the main ingredient and mix carefully.",
+      "Cook or assemble until the ingredients are tender and flavours combine.",
+      "Taste, adjust seasoning and serve."
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Adalu",
+    "category": "Traditional Nigerian Dishes",
+    "description": "Adalu, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrEeinndLwiM5FETJFQ0iVp6s15tIl9-wbYZ3UIgcESg&s=10",
+    "ingredients": [
+      "Traditional main ingredient for the dish",
+      "Palm oil",
+      "Pepper",
+      "Onion",
+      "Crayfish",
+      "Locust beans or traditional seasoning where appropriate",
+      "Leafy vegetables where required",
+      "Salt"
+    ],
+    "instructions": [
+      "Prepare the main ingredient according to the dish: wash, peel, soak, grate or cook as needed.",
+      "Prepare the pepper, vegetables and other ingredients.",
+      "Heat or combine the palm oil and seasonings as the dish requires.",
+      "Add the main ingredient and mix carefully.",
+      "Cook or assemble until the ingredients are tender and flavours combine.",
+      "Taste, adjust seasoning and serve."
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Ekuru",
+    "category": "Traditional Nigerian Dishes",
+    "description": "Ekuru, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbqP5qKM-S_ENHJMYaoBg1krkXomd_MLZcu1fdfan_Iw&s=10",
+    "ingredients": [
+      "Traditional main ingredient for the dish",
+      "Palm oil",
+      "Pepper",
+      "Onion",
+      "Crayfish",
+      "Locust beans or traditional seasoning where appropriate",
+      "Leafy vegetables where required",
+      "Salt"
+    ],
+    "instructions": [
+      "Prepare the main ingredient according to the dish: wash, peel, soak, grate or cook as needed.",
+      "Prepare the pepper, vegetables and other ingredients.",
+      "Heat or combine the palm oil and seasonings as the dish requires.",
+      "Add the main ingredient and mix carefully.",
+      "Cook or assemble until the ingredients are tender and flavours combine.",
+      "Taste, adjust seasoning and serve."
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Ofe Akwu",
+    "category": "Traditional Nigerian Dishes",
+    "description": "Ofe Akwu, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVYwvWkMWrLkspsUnG00YlO50zoHpit_xej0ZlAK8Ouw&s=10",
+    "ingredients": [
+      "Traditional main ingredient for the dish",
+      "Palm oil",
+      "Pepper",
+      "Onion",
+      "Crayfish",
+      "Locust beans or traditional seasoning where appropriate",
+      "Leafy vegetables where required",
+      "Salt"
+    ],
+    "instructions": [
+      "Prepare the main ingredient according to the dish: wash, peel, soak, grate or cook as needed.",
+      "Prepare the pepper, vegetables and other ingredients.",
+      "Heat or combine the palm oil and seasonings as the dish requires.",
+      "Add the main ingredient and mix carefully.",
+      "Cook or assemble until the ingredients are tender and flavours combine.",
+      "Taste, adjust seasoning and serve."
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Yam Porridge",
+    "category": "Yam, Beans and Plantain Dishes",
+    "description": "Yam Porridge, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNz_xhzAemk3vs0aa7MsHLVXOp1bv4PLG-4rF1jc25yg&s=10",
+    "ingredients": [
+      "Yam, beans, plantain or sweet potato as appropriate",
+      "Tomatoes",
+      "Pepper",
+      "Onion",
+      "Palm oil or vegetable oil",
+      "Leafy vegetables",
+      "Salt and seasoning",
+      "Water or stock"
+    ],
+    "instructions": [
+      "Peel and cut the yam, plantain or sweet potato, or sort and rinse the beans.",
+      "Prepare the pepper, tomatoes and onion.",
+      "Place the main ingredient in a pot with water or stock and cook until nearly tender.",
+      "Add the pepper mixture, oil and seasoning.",
+      "Simmer until fully cooked; add vegetables near the end where appropriate.",
+      "Taste and serve warm."
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Beans Porridge",
+    "category": "Yam, Beans and Plantain Dishes",
+    "description": "Beans Porridge, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnL3YxpkH0CpBhg4CtoAN6zl_KIY02O7fZfR2LfXUSMQ&s=10",
+    "ingredients": [
+      "Yam, beans, plantain or sweet potato as appropriate",
+      "Tomatoes",
+      "Pepper",
+      "Onion",
+      "Palm oil or vegetable oil",
+      "Leafy vegetables",
+      "Salt and seasoning",
+      "Water or stock"
+    ],
+    "instructions": [
+      "Peel and cut the yam, plantain or sweet potato, or sort and rinse the beans.",
+      "Prepare the pepper, tomatoes and onion.",
+      "Place the main ingredient in a pot with water or stock and cook until nearly tender.",
+      "Add the pepper mixture, oil and seasoning.",
+      "Simmer until fully cooked; add vegetables near the end where appropriate.",
+      "Taste and serve warm."
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Plantain Porridge",
+    "category": "Yam, Beans and Plantain Dishes",
+    "description": "Plantain Porridge, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5cOLhXACgcfyUaMcFa3ptBAgrR_3dW_R0j903CXTbIg&s=10",
+    "ingredients": [
+      "Yam, beans, plantain or sweet potato as appropriate",
+      "Tomatoes",
+      "Pepper",
+      "Onion",
+      "Palm oil or vegetable oil",
+      "Leafy vegetables",
+      "Salt and seasoning",
+      "Water or stock"
+    ],
+    "instructions": [
+      "Peel and cut the yam, plantain or sweet potato, or sort and rinse the beans.",
+      "Prepare the pepper, tomatoes and onion.",
+      "Place the main ingredient in a pot with water or stock and cook until nearly tender.",
+      "Add the pepper mixture, oil and seasoning.",
+      "Simmer until fully cooked; add vegetables near the end where appropriate.",
+      "Taste and serve warm."
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Boiled Plantain and Stew",
+    "category": "Yam, Beans and Plantain Dishes",
+    "description": "Boiled Plantain and Stew, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6076ikvsVu8ItOUBovEtnvAsE657XUlUoWm79XOIreA&s=10",
+    "ingredients": [
+      "Yam, beans, plantain or sweet potato as appropriate",
+      "Tomatoes",
+      "Pepper",
+      "Onion",
+      "Palm oil or vegetable oil",
+      "Leafy vegetables",
+      "Salt and seasoning",
+      "Water or stock"
+    ],
+    "instructions": [
+      "Peel and cut the yam, plantain or sweet potato, or sort and rinse the beans.",
+      "Prepare the pepper, tomatoes and onion.",
+      "Place the main ingredient in a pot with water or stock and cook until nearly tender.",
+      "Add the pepper mixture, oil and seasoning.",
+      "Simmer until fully cooked; add vegetables near the end where appropriate.",
+      "Taste and serve warm."
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Fried Plantain and Beans",
+    "category": "Yam, Beans and Plantain Dishes",
+    "description": "Fried Plantain and Beans, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFPl49HmZkIduHJqorc1Rv-DC5i2avM6zKGsRyEl8nKA&s=10",
+    "ingredients": [
+      "Yam, beans, plantain or sweet potato as appropriate",
+      "Tomatoes",
+      "Pepper",
+      "Onion",
+      "Palm oil or vegetable oil",
+      "Leafy vegetables",
+      "Salt and seasoning",
+      "Water or stock"
+    ],
+    "instructions": [
+      "Peel and cut the yam, plantain or sweet potato, or sort and rinse the beans.",
+      "Prepare the pepper, tomatoes and onion.",
+      "Place the main ingredient in a pot with water or stock and cook until nearly tender.",
+      "Add the pepper mixture, oil and seasoning.",
+      "Simmer until fully cooked; add vegetables near the end where appropriate.",
+      "Taste and serve warm."
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Yam and Vegetable Sauce",
+    "category": "Yam, Beans and Plantain Dishes",
+    "description": "Yam and Vegetable Sauce, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR77O9XfFFnNI-IqrskW4cfwVEVOhXvGTQ3VusdFEuGww&s=10",
+    "ingredients": [
+      "Yam, beans, plantain or sweet potato as appropriate",
+      "Tomatoes",
+      "Pepper",
+      "Onion",
+      "Palm oil or vegetable oil",
+      "Leafy vegetables",
+      "Salt and seasoning",
+      "Water or stock"
+    ],
+    "instructions": [
+      "Peel and cut the yam, plantain or sweet potato, or sort and rinse the beans.",
+      "Prepare the pepper, tomatoes and onion.",
+      "Place the main ingredient in a pot with water or stock and cook until nearly tender.",
+      "Add the pepper mixture, oil and seasoning.",
+      "Simmer until fully cooked; add vegetables near the end where appropriate.",
+      "Taste and serve warm."
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Beans and Corn Porridge",
+    "category": "Yam, Beans and Plantain Dishes",
+    "description": "Beans and Corn Porridge, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrEeinndLwiM5FETJFQ0iVp6s15tIl9-wbYZ3UIgcESg&s=10",
+    "ingredients": [
+      "Yam, beans, plantain or sweet potato as appropriate",
+      "Tomatoes",
+      "Pepper",
+      "Onion",
+      "Palm oil or vegetable oil",
+      "Leafy vegetables",
+      "Salt and seasoning",
+      "Water or stock"
+    ],
+    "instructions": [
+      "Peel and cut the yam, plantain or sweet potato, or sort and rinse the beans.",
+      "Prepare the pepper, tomatoes and onion.",
+      "Place the main ingredient in a pot with water or stock and cook until nearly tender.",
+      "Add the pepper mixture, oil and seasoning.",
+      "Simmer until fully cooked; add vegetables near the end where appropriate.",
+      "Taste and serve warm."
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Roasted Plantain and Groundnuts",
+    "category": "Yam, Beans and Plantain Dishes",
+    "description": "Roasted Plantain and Groundnuts, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnV-7uqW8_xiSKvBUcXGoG7Demw9BIs6GoYovbz2SZlQ&s=10",
+    "ingredients": [
+      "Yam, beans, plantain or sweet potato as appropriate",
+      "Tomatoes",
+      "Pepper",
+      "Onion",
+      "Palm oil or vegetable oil",
+      "Leafy vegetables",
+      "Salt and seasoning",
+      "Water or stock"
+    ],
+    "instructions": [
+      "Peel and cut the yam, plantain or sweet potato, or sort and rinse the beans.",
+      "Prepare the pepper, tomatoes and onion.",
+      "Place the main ingredient in a pot with water or stock and cook until nearly tender.",
+      "Add the pepper mixture, oil and seasoning.",
+      "Simmer until fully cooked; add vegetables near the end where appropriate.",
+      "Taste and serve warm."
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Boiled Sweet Potato and Sauce",
+    "category": "Yam, Beans and Plantain Dishes",
+    "description": "Boiled Sweet Potato and Sauce, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5dNdIl47qGIPuquT33JgRTof7_OzZMxDQO7sz201Ctw&s=10",
+    "ingredients": [
+      "Yam, beans, plantain or sweet potato as appropriate",
+      "Tomatoes",
+      "Pepper",
+      "Onion",
+      "Palm oil or vegetable oil",
+      "Leafy vegetables",
+      "Salt and seasoning",
+      "Water or stock"
+    ],
+    "instructions": [
+      "Peel and cut the yam, plantain or sweet potato, or sort and rinse the beans.",
+      "Prepare the pepper, tomatoes and onion.",
+      "Place the main ingredient in a pot with water or stock and cook until nearly tender.",
+      "Add the pepper mixture, oil and seasoning.",
+      "Simmer until fully cooked; add vegetables near the end where appropriate.",
+      "Taste and serve warm."
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Yam and Palm Oil Sauce",
+    "category": "Yam, Beans and Plantain Dishes",
+    "description": "Yam and Palm Oil Sauce, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfIxHM0wqE-kzDhMgkb5jukB4J3o6_z8f1K9xVNxCj2A&s=10",
+    "ingredients": [
+      "Yam, beans, plantain or sweet potato as appropriate",
+      "Tomatoes",
+      "Pepper",
+      "Onion",
+      "Palm oil or vegetable oil",
+      "Leafy vegetables",
+      "Salt and seasoning",
+      "Water or stock"
+    ],
+    "instructions": [
+      "Peel and cut the yam, plantain or sweet potato, or sort and rinse the beans.",
+      "Prepare the pepper, tomatoes and onion.",
+      "Place the main ingredient in a pot with water or stock and cook until nearly tender.",
+      "Add the pepper mixture, oil and seasoning.",
+      "Simmer until fully cooked; add vegetables near the end where appropriate.",
+      "Taste and serve warm."
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Jollof Spaghetti",
+    "category": "Spaghetti and Other Meals",
+    "description": "Jollof Spaghetti, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZwY4Cd8l2jSqFihqUkIONvgDlM8bz0T-wvj-E-MP14A&s=10",
+    "ingredients": [
+      "Spaghetti, macaroni or other main ingredient",
+      "Tomatoes",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil",
+      "Stock or water",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Boil the pasta or prepare the main ingredient as needed, then drain if appropriate.",
+      "Blend or chop the tomatoes, peppers and onion.",
+      "Heat oil and cook the pepper mixture until thickened.",
+      "Add stock and seasoning, then combine with the pasta or main ingredient.",
+      "Simmer briefly, stirring so the sauce coats evenly and the food is cooked through.",
+      "Taste and serve hot."
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Nigerian Spaghetti Stir-fry",
+    "category": "Spaghetti and Other Meals",
+    "description": "Nigerian Spaghetti Stir-fry, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtOHIKNPsqvP7F5bf87W-oO6bx5Q9dNZI8_IydyI2obg&s=10",
+    "ingredients": [
+      "Spaghetti, macaroni or other main ingredient",
+      "Tomatoes",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil",
+      "Stock or water",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Boil the pasta or prepare the main ingredient as needed, then drain if appropriate.",
+      "Blend or chop the tomatoes, peppers and onion.",
+      "Heat oil and cook the pepper mixture until thickened.",
+      "Add stock and seasoning, then combine with the pasta or main ingredient.",
+      "Simmer briefly, stirring so the sauce coats evenly and the food is cooked through.",
+      "Taste and serve hot."
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Spaghetti and Stew",
+    "category": "Spaghetti and Other Meals",
+    "description": "Spaghetti and Stew, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw_KdZRSwgl1gd0isB4miE34t4HE4eo9en1FuoLXHHKQ&s=10",
+    "ingredients": [
+      "Spaghetti, macaroni or other main ingredient",
+      "Tomatoes",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil",
+      "Stock or water",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Boil the pasta or prepare the main ingredient as needed, then drain if appropriate.",
+      "Blend or chop the tomatoes, peppers and onion.",
+      "Heat oil and cook the pepper mixture until thickened.",
+      "Add stock and seasoning, then combine with the pasta or main ingredient.",
+      "Simmer briefly, stirring so the sauce coats evenly and the food is cooked through.",
+      "Taste and serve hot."
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Macaroni Jollof",
+    "category": "Spaghetti and Other Meals",
+    "description": "Macaroni Jollof, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsEFwdKHT0IkpQ-v5DW9cTozh_0nCndtH-j4Ftiw0EHg&s=10",
+    "ingredients": [
+      "Spaghetti, macaroni or other main ingredient",
+      "Tomatoes",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil",
+      "Stock or water",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Boil the pasta or prepare the main ingredient as needed, then drain if appropriate.",
+      "Blend or chop the tomatoes, peppers and onion.",
+      "Heat oil and cook the pepper mixture until thickened.",
+      "Add stock and seasoning, then combine with the pasta or main ingredient.",
+      "Simmer briefly, stirring so the sauce coats evenly and the food is cooked through.",
+      "Taste and serve hot."
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Nigerian Coconut Spaghetti",
+    "category": "Spaghetti and Other Meals",
+    "description": "Nigerian Coconut Spaghetti, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQt_3dzUZx1RvzmL03ko7L_N1pTguQBbHtjLirRo6BRg&s=10",
+    "ingredients": [
+      "Spaghetti, macaroni or other main ingredient",
+      "Tomatoes",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil",
+      "Stock or water",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Boil the pasta or prepare the main ingredient as needed, then drain if appropriate.",
+      "Blend or chop the tomatoes, peppers and onion.",
+      "Heat oil and cook the pepper mixture until thickened.",
+      "Add stock and seasoning, then combine with the pasta or main ingredient.",
+      "Simmer briefly, stirring so the sauce coats evenly and the food is cooked through.",
+      "Taste and serve hot."
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Pepper Soup",
+    "category": "Spaghetti and Other Meals",
+    "description": "Pepper Soup, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiskHCVrePGejE8RpJs19A4HMw3tB52Gka8pNHCQHqUQ&s=10",
+    "ingredients": [
+      "Spaghetti, macaroni or other main ingredient",
+      "Tomatoes",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil",
+      "Stock or water",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Boil the pasta or prepare the main ingredient as needed, then drain if appropriate.",
+      "Blend or chop the tomatoes, peppers and onion.",
+      "Heat oil and cook the pepper mixture until thickened.",
+      "Add stock and seasoning, then combine with the pasta or main ingredient.",
+      "Simmer briefly, stirring so the sauce coats evenly and the food is cooked through.",
+      "Taste and serve hot."
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Goat Meat Pepper Soup",
+    "category": "Spaghetti and Other Meals",
+    "description": "Goat Meat Pepper Soup, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJrFZQ8hafGV6gGTUnJ1mubLrrBJuElJPIsg9lnU_2pw&s=10",
+    "ingredients": [
+      "Spaghetti, macaroni or other main ingredient",
+      "Tomatoes",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil",
+      "Stock or water",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Boil the pasta or prepare the main ingredient as needed, then drain if appropriate.",
+      "Blend or chop the tomatoes, peppers and onion.",
+      "Heat oil and cook the pepper mixture until thickened.",
+      "Add stock and seasoning, then combine with the pasta or main ingredient.",
+      "Simmer briefly, stirring so the sauce coats evenly and the food is cooked through.",
+      "Taste and serve hot."
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Chicken Pepper Soup",
+    "category": "Spaghetti and Other Meals",
+    "description": "Chicken Pepper Soup, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtUZlEMjs55w1nSzb5kUEPr7XRYcBOUMiCcwAyafEHog&s=10",
+    "ingredients": [
+      "Spaghetti, macaroni or other main ingredient",
+      "Tomatoes",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil",
+      "Stock or water",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Boil the pasta or prepare the main ingredient as needed, then drain if appropriate.",
+      "Blend or chop the tomatoes, peppers and onion.",
+      "Heat oil and cook the pepper mixture until thickened.",
+      "Add stock and seasoning, then combine with the pasta or main ingredient.",
+      "Simmer briefly, stirring so the sauce coats evenly and the food is cooked through.",
+      "Taste and serve hot."
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Ukodo",
+    "category": "Spaghetti and Other Meals",
+    "description": "Ukodo, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUCC_vo9CIlHCaiOZWWcATzsG3N1rmU0lLc2j3ZL929Q&s=10",
+    "ingredients": [
+      "Spaghetti, macaroni or other main ingredient",
+      "Tomatoes",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil",
+      "Stock or water",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Boil the pasta or prepare the main ingredient as needed, then drain if appropriate.",
+      "Blend or chop the tomatoes, peppers and onion.",
+      "Heat oil and cook the pepper mixture until thickened.",
+      "Add stock and seasoning, then combine with the pasta or main ingredient.",
+      "Simmer briefly, stirring so the sauce coats evenly and the food is cooked through.",
+      "Taste and serve hot."
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Groundnut Soup",
+    "category": "Spaghetti and Other Meals",
+    "description": "Groundnut Soup, a Nigerian favourite prepared with familiar local ingredients.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIHENIZ971Ie5NVcYW-pAWiZHplY7xg4HKVtVu8BtQGQ&s=10",
+    "ingredients": [
+      "Spaghetti, macaroni or other main ingredient",
+      "Tomatoes",
+      "Red bell pepper",
+      "Scotch bonnet pepper",
+      "Onion",
+      "Vegetable oil",
+      "Stock or water",
+      "Salt and seasoning"
+    ],
+    "instructions": [
+      "Boil the pasta or prepare the main ingredient as needed, then drain if appropriate.",
+      "Blend or chop the tomatoes, peppers and onion.",
+      "Heat oil and cook the pepper mixture until thickened.",
+      "Add stock and seasoning, then combine with the pasta or main ingredient.",
+      "Simmer briefly, stirring so the sauce coats evenly and the food is cooked through.",
+      "Taste and serve hot."
+    ]
+  }
+]
