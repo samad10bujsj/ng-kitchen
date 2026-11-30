@@ -1,9 +1,12 @@
+
 {
   "name": "nigerian-recipe-api",
   "version": "1.0.0",
   "scripts": {
     "start": "node server.js",
-    "dev": "vite"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "dependencies": {
     "cors": "^2.8.5",
@@ -15,5 +18,3 @@
     "vite": "^6.0.0"
   }
 }
-
-
