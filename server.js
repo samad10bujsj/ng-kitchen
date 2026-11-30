@@ -72,10 +72,13 @@ app.get("/recipes/search", (req, res) => {
   res.json(results);
 });
 
-const PORT = 3000;
+if (require.main === module) {
+  const PORT = process.env.PORT || 3000;
 
-app.listen(PORT, () => {
-  console.log(`Recipe API running at http://localhost:${PORT}`);
-});
+  app.listen(PORT, () => {
+    console.log(`Recipe API running at http://localhost:${PORT}`);
+  });
+}
 
+module.exports = app;
 // http://localhost:3000
