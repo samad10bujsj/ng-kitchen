@@ -10,11 +10,11 @@ const [selectedCategory, setSelectedCategory] = useState("All Categories");
 const [selectedRecipe, setSelectedRecipe] = useState(null)
 
   useEffect(() => {
-   fetch("http://localhost:3000/recipes")
+   fetch("https://ng-kitchen-api.onrender.com/recipes")
     .then(response => response.json())
     .then(data => setRecipes(data))
 
-    fetch("http://localhost:3000/categories")
+    fetch("https://ng-kitchen-api.onrender.com/categories")
     .then(response => response.json())
     .then(data => setCategories(data))
   }, []);

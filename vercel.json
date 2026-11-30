@@ -1,0 +1,17 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/recipes",
+      "destination": "/api/recipes"
+    },
+    {
+      "source": "/recipes/(.*)",
+      "destination": "/api/recipes/$1"
+    },
+    {
+      "source": "/categories",
+      "destination": "/api/categories"
+    }
+  ]
+}
